@@ -18,8 +18,8 @@ Une application mobile pour créer, partager et explorer des équipes du jeu **A
 ### 🔍 Recherche avancée
 - Filtres multiples pour trouver l'équipe qui vous correspond
 - Recherche par nombre de personnages (1p à 6p)
-- Filtrage par classes (Cra, Ecaflip, Eniripsa, Enutrof, Feca, Iop, Osamodas, Pandawa, Roublard, Sacrieur, Sadida, Sram, Xelor)
-- Tri par popularité ou récence
+- Filtrage par classes
+- Tri par popularité ou date
 
 ### 📚 Base de données complète
 - Parcourez tous les sorts du jeu
